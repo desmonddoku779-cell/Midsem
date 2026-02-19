@@ -1,0 +1,24 @@
+# Compiled files
+*.o
+*.exe
+*.out
+*.app
+*.dll
+
+# IDE files
+.vscode/
+Project1.dev
+Project1.layout
+.copilot/
+
+# Generated data files
+students.txt
+
+# OS specific
+*.dat
+*.ini
+Thumbs.db
+
+# Temporary files
+*.log
+ntuser.dat.LOG*
